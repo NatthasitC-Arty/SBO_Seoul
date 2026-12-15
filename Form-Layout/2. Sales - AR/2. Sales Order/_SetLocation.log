@@ -1,0 +1,24 @@
+﻿[2026-08-31 14:21:11][INFO] === Set-DatasourceLocation start ===
+[2026-08-31 14:21:11][INFO] Path=C:\GitHub\SBO_Seoul\Form-Layout\2. Sales - AR\2. Sales Order  NewServer=172.17.0.22  OldServer=  NewDatabase=SBO_Seoul_Clinic_API  NewUser=  WhatIf=False
+[2026-08-31 14:21:12][INFO] Found 1 report file(s).
+[2026-08-31 14:21:12][INFO] --> C:\GitHub\SBO_Seoul\Form-Layout\2. Sales - AR\2. Sales Order\1.Sale Order_ใบสั่งขาย_(Dis)\1.Sale Order_ใบสั่งขาย_(Dis).rpt
+[2026-08-31 14:21:13][OK]   [main] 'AR_SO' server '172.17.0.22' -> '172.17.0.22' db SBO_Seoul_Clinic -> SBO_Seoul_Clinic_API
+[2026-08-31 14:21:14][OK]   [main] 'Address' server '172.17.0.22' -> '172.17.0.22' db SBO_Seoul_Clinic -> SBO_Seoul_Clinic_API
+[2026-08-31 14:21:14][OK]   [main] 'Create' server '172.17.0.22' -> '172.17.0.22' db SBO_Seoul_Clinic -> SBO_Seoul_Clinic_API
+[2026-08-31 14:21:14][OK]   [main] 'Approve' server '172.17.0.22' -> '172.17.0.22' db SBO_Seoul_Clinic -> SBO_Seoul_Clinic_API
+[2026-08-31 14:21:14][OK]   [sub:Hremark] 'Command' server '172.17.0.22' -> '172.17.0.22' db SBO_Seoul_Clinic_API -> SBO_Seoul_Clinic_API
+[2026-08-31 14:21:14][OK]   [sub:Remark] 'Command' server '172.17.0.22' -> '172.17.0.22' db SBO_Seoul_Clinic_API -> SBO_Seoul_Clinic_API
+[2026-08-31 14:21:14][OK]   saved 6 table(s)
+[2026-08-31 14:21:14][INFO] === Done. ok=1  err=0  skipped=0  total=1 ===
+[2026-08-31 14:22:00][INFO] === Set-DatasourceLocation start ===
+[2026-08-31 14:22:00][INFO] Path=C:\GitHub\SBO_Seoul\Form-Layout\2. Sales - AR\2. Sales Order  NewServer=172.17.0.22  OldServer=  NewDatabase=SBO_Seoul_Clinic  NewUser=  WhatIf=False
+[2026-08-31 14:22:00][INFO] Found 1 report file(s).
+[2026-08-31 14:22:00][INFO] --> C:\GitHub\SBO_Seoul\Form-Layout\2. Sales - AR\2. Sales Order\1.Sale Order_ใบสั่งขาย_(Dis)\1.Sale Order_ใบสั่งขาย_(Dis).rpt
+[2026-08-31 14:22:01][OK]   [main] 'AR_SO' server '172.17.0.22' -> '172.17.0.22' db SBO_Seoul_Clinic_API -> SBO_Seoul_Clinic
+[2026-08-31 14:22:02][OK]   [main] 'Address' server '172.17.0.22' -> '172.17.0.22' db SBO_Seoul_Clinic_API -> SBO_Seoul_Clinic
+[2026-08-31 14:22:02][OK]   [main] 'Create' server '172.17.0.22' -> '172.17.0.22' db SBO_Seoul_Clinic_API -> SBO_Seoul_Clinic
+[2026-08-31 14:22:02][OK]   [main] 'Approve' server '172.17.0.22' -> '172.17.0.22' db SBO_Seoul_Clinic_API -> SBO_Seoul_Clinic
+[2026-08-31 14:22:02][OK]   [sub:Hremark] 'Command' server '172.17.0.22' -> '172.17.0.22' db SBO_Seoul_Clinic -> SBO_Seoul_Clinic
+[2026-08-31 14:22:02][OK]   [sub:Remark] 'Command' server '172.17.0.22' -> '172.17.0.22' db SBO_Seoul_Clinic -> SBO_Seoul_Clinic
+[2026-08-31 14:22:02][OK]   saved 6 table(s)
+[2026-08-31 14:22:02][INFO] === Done. ok=1  err=0  skipped=0  total=1 ===

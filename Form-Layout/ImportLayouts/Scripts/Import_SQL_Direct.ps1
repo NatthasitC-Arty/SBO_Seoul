@@ -33,7 +33,7 @@ $TypeCodeMap = @{
     "13"         = "INV2"   # AR Invoice (Items)
     "14"         = "RIN2"   # AR Credit Note (Items)
     "1470000113" = "PRQ2"   # Purchase Request (Items)
-    "540000405"  = "PQT2"   # Purchase Quotation (Items)
+    "540000006"  = "PQT2"   # Purchase Quotation (Items)
     "22"         = "POR2"   # Purchase Order (Items)
     "20"         = "PDN2"   # Goods Receipt PO (Items)
     "21"         = "RPD2"   # Goods Return (Items)
@@ -144,6 +144,9 @@ function Read-MapExcel {
                 ObjectType   = $cells[8]
                 FormMenuUID  = $cells[9]
                 LayoutName   = $cells[10]
+                # Col K (optional): TypeCode override, e.g. INV1 = AR Invoice (Service).
+                # Empty -> use $TypeCodeMap[ObjectType] (Items variant).
+                TypeCode     = $cells[11]
             }
             if ($item.RPT_FileName) { $list += $item }
         }
@@ -192,6 +195,13 @@ foreach ($row in $mapRows) {
         Write-Log "SKIP no ObjectType: $($row.RPT_FileName)" "WARN"; $skip++; continue
     }
     $typeCode = $TypeCodeMap[$objType]
+    if (-not [string]::IsNullOrWhiteSpace([string]$row.TypeCode)) {
+        $ovr = ([string]$row.TypeCode).Trim().ToUpper()
+        if ($ovr -notmatch '^[A-Z]{3}[0-9]$') {
+            Write-Log "SKIP bad TypeCode override '$ovr' : $($row.RPT_FileName)" "WARN"; $skip++; continue
+        }
+        $typeCode = $ovr
+    }
     if ([string]::IsNullOrWhiteSpace($typeCode)) {
         Write-Log "SKIP unmapped ObjectType=$objType : $($row.RPT_FileName)" "WARN"; $skip++; continue
     }

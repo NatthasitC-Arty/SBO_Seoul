@@ -179,3 +179,26 @@
 [2026-06-29 12:10:22] [INFO] Read 129 CSHS rows; expanded to 205 CSV rows
 [2026-06-29 12:10:22] [INFO] === Done. Exported 205 records ===
 [2026-06-29 12:10:22] [INFO] Output: C:\GitHub\SBO_Seoul\Form-Layout\ImportUDV\Scripts\..\Config\UDV_Export_20260629_121021.csv
+[2026-11-07 13:29:38] [INFO] === Start UDV/FMS Export (SQL Direct) ===
+[2026-11-07 13:29:38] [INFO] Server   : 172.17.0.22
+[2026-11-07 13:29:38] [INFO] CompanyDB: SBO_Seoul_Clinic
+[2026-11-07 13:29:38] [INFO] OutFile  : C:\GitHub\SBO_Seoul\Form-Layout\ImportUDV\Scripts\..\Config\UDV_Export_20261107_132938.csv
+[2026-11-07 13:30:04] [INFO] === Start UDV/FMS Export (SQL Direct) ===
+[2026-11-07 13:30:04] [INFO] Server   : 172.17.0.22
+[2026-11-07 13:30:04] [INFO] CompanyDB: SBO_Seoul_Clinic
+[2026-11-07 13:30:04] [INFO] OutFile  : C:\GitHub\SBO_Seoul\Form-Layout\ImportUDV\Scripts\..\Config\UDV_Export_20261107_133003.csv
+[2026-11-07 13:30:18] [INFO] === Start UDV/FMS Export (SQL Direct) ===
+[2026-11-07 13:30:18] [INFO] Server   : 172.17.0.22
+[2026-11-07 13:30:18] [INFO] CompanyDB: SBO_Seoul_Clinic
+[2026-11-07 13:30:18] [INFO] OutFile  : C:\GitHub\SBO_Seoul\Form-Layout\ImportUDV\Scripts\..\Config\UDV_Export_20261107_133018.csv
+[2026-11-07 13:32:23] [INFO] === Start UDV/FMS Export (SQL Direct) ===
+[2026-11-07 13:32:23] [INFO] Server   : 10.0.70.61
+[2026-11-07 13:32:23] [INFO] CompanyDB: SBO_Seoul_Clinic
+[2026-11-07 13:32:23] [INFO] OutFile  : C:\GitHub\SBO_Seoul\Form-Layout\ImportUDV\Scripts\..\Config\UDV_Export_20261107_133223.csv
+[2026-11-07 13:32:23] [INFO] Connected to SQL: 10.0.70.61 / SBO_Seoul_Clinic
+[2026-11-07 13:32:24] [INFO] CSHS columns (10): ActionT, ByField, ColID, FieldID, FormID, FrceRfrsh, IndexID, ItemID, QueryId, Refresh
+[2026-11-07 13:32:24] [INFO] Loaded 322 saved queries from OUQR
+[2026-11-07 13:32:24] [INFO] Loaded SHS1 triggers for 56 CSHS row(s)
+[2026-11-07 13:32:24] [INFO] Read 102 CSHS rows; expanded to 147 CSV rows
+[2026-11-07 13:32:24] [INFO] === Done. Exported 147 records ===
+[2026-11-07 13:32:24] [INFO] Output: C:\GitHub\SBO_Seoul\Form-Layout\ImportUDV\Scripts\..\Config\UDV_Export_20261107_133223.csv
